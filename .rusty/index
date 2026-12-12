@@ -1,0 +1,325 @@
+{
+  "entries": {
+    ".env.example": {
+      "blob_hash": "b9cc20f28389898a84c5d6c1bceadbd5e3dc2f705dc1e711da17edd1a55370f8"
+    },
+    ".gitignore": {
+      "blob_hash": "d0a1d27c55247ae522b3f971369b6f2e521b118f49c9d3f8d1b268b4262b7812"
+    },
+    ".rustyignore": {
+      "blob_hash": "39a73a5d8025e62fca7c2d31be6c7b721a1ad460f58c9974810a20bea571f818"
+    },
+    "README.md": {
+      "blob_hash": "7fe06e1cc4dee38d62dd25040219f59f4d4f889654743612a7d12e2aacbb4bfd"
+    },
+    "README_1_ARCHITECTURE_FLOW.md": {
+      "blob_hash": "0d1f316f6983a19eb81262179ec9d046d0b70e9759c1fefcc7f6bd398221bd47"
+    },
+    "backend/README.md": {
+      "blob_hash": "25096498a7e7c3b51bfa93312a94d0ea14f47c30d93fba01faaed225fa96add6"
+    },
+    "backend/__init__.py": {
+      "blob_hash": "e5d907327cd797c1201884d00efccf2c899835fc5bfd3343ff003b6303ad977e"
+    },
+    "backend/api/README.md": {
+      "blob_hash": "354980f9cf82529fb102b7b8763da18a157e0cdcd9af8a6c656eeb1871a6833c"
+    },
+    "backend/api/__init__.py": {
+      "blob_hash": "c53a0715d298714e03d71340b7b00c742c52af72a0c19415d7031670e4d64524"
+    },
+    "backend/api/routes_eval.py": {
+      "blob_hash": "8501f7120ea2d45b42cfab2df0673eaeb27ebaae12e4b47bc1959349ce4d0257"
+    },
+    "backend/api/routes_graph.py": {
+      "blob_hash": "8ac58515d8b29f6da8d9aae71e4a60e9beb49e95b3ed155054772ae0d89ce7e9"
+    },
+    "backend/api/routes_index.py": {
+      "blob_hash": "b5b575ccb1db1f5b8630496b0a8da3b4edda3744fe8fc9e3d3fce2bfdf9791af"
+    },
+    "backend/api/routes_query.py": {
+      "blob_hash": "7495760cbeb61ecff39a3dbd41407b2b57cafcef25237f71ad23e2dfc7a8e441"
+    },
+    "backend/config.py": {
+      "blob_hash": "9b60988c9b8503a450dc92d61f89610900c91875fe321c856daeecedf1bb1e5d"
+    },
+    "backend/evaluation/README.md": {
+      "blob_hash": "e0a44981078d7f357fe1f46591c6a9161cc6a43c71bfb4b9fdc498647a9cdb24"
+    },
+    "backend/evaluation/__init__.py": {
+      "blob_hash": "12425fc061314114cd0c5fb9ca57127005f0ce968d429224912ef04d35d34587"
+    },
+    "backend/evaluation/eval_questions.json": {
+      "blob_hash": "76550eb73d5419ef3953f27d93632686916330f9f5052124a582503e56771e54"
+    },
+    "backend/evaluation/evaluate.py": {
+      "blob_hash": "76a036cb9519499fcb0daf8df98ae86a13f5f1dbf119f95e37053af8fb94b22a"
+    },
+    "backend/evaluation/evaluators.py": {
+      "blob_hash": "de6aeb76557dd268a0245dbbfdf2530d63f87adcddfa607ad045a9ceff2b30bc"
+    },
+    "backend/main.py": {
+      "blob_hash": "16bdfa6bfbde6ea5f0ea9712c6245e3b016b110fa0d50ce6bd12b1972733dde3"
+    },
+    "backend/package-lock.json": {
+      "blob_hash": "0e774495309e92b9d97bc79f71314135dbb1dd93c0a1a45e47cd1a6ab3d4950d"
+    },
+    "backend/pipeline/README.md": {
+      "blob_hash": "d6085f5962f930dd56e698c6488a918ba14a3eb3fa2e11b0c68668045c5c3c23"
+    },
+    "backend/pipeline/__init__.py": {
+      "blob_hash": "7873c584033a9941c928c763554d2ac99bf6432e1783f7e43c54edacb2a30df1"
+    },
+    "backend/pipeline/chunking.py": {
+      "blob_hash": "1d2f486164e175adee30846dff3ac0ebecdadee903a7fe4150d902bf50c84343"
+    },
+    "backend/pipeline/communities.py": {
+      "blob_hash": "3d4ccb640db6d5d769fd0b1c3dd2ace073012f37ed2b29bc2d5fc38c341e2ef5"
+    },
+    "backend/pipeline/entity_merge.py": {
+      "blob_hash": "80cf49d181e59aa7447042944ddbded3e47ff7fbf40a8be48d3fe82b31f92928"
+    },
+    "backend/pipeline/extract.py": {
+      "blob_hash": "7266ef28f62194a02b3089dec3eab09c7089071909fe6fdb53e53dadce35118d"
+    },
+    "backend/pipeline/graph_build.py": {
+      "blob_hash": "39317b2a059c170f96fb745a832d1c7a4736ecc19bca735626530a620f6ddccc"
+    },
+    "backend/pipeline/indexer.py": {
+      "blob_hash": "84975a91d2f528755a1429eb5016b4e6f15276c42d60bb3ef41d25659991b78c"
+    },
+    "backend/pipeline/loaders.py": {
+      "blob_hash": "bb600294f6fc16ccfd783e82696ff5d4eeb7b35801679897b41d748c17761c3b"
+    },
+    "backend/pipeline/stores.py": {
+      "blob_hash": "71976aaf5511ccaf5d1ad499594b917fd6cfda4713941154fc99c627fda42639"
+    },
+    "backend/retrieval/README.md": {
+      "blob_hash": "5d9d9c8a94aefed6c8b7bc940f6e62b6d435bf88fd23744c7516b1c2fc662163"
+    },
+    "backend/retrieval/__init__.py": {
+      "blob_hash": "af467521b4e5959c2e76917f63a01dc645e0f876810935ff3102ecfaa1f5020f"
+    },
+    "backend/retrieval/baseline.py": {
+      "blob_hash": "506c546c776312e27805c344adb4fa4d32aa7550f8d67b2550df53a6a91da0b4"
+    },
+    "backend/retrieval/global_search.py": {
+      "blob_hash": "e92e79dd220a36241006883d97c18ec05f970452d83140e9e94baa05166078c3"
+    },
+    "backend/retrieval/local_search.py": {
+      "blob_hash": "13b80b75c494f5df6947b29daeec3befcaf86e936522ed3e806d21fa94098d97"
+    },
+    "backend/retrieval/router.py": {
+      "blob_hash": "3f17f3ab3f829f3a6dcc2ad2ae377562e49d536425d15bdd4802a7c49d421188"
+    },
+    "backend/tracing.py": {
+      "blob_hash": "46318019503bfdf909fd0269e9d1adf16fd1db19ddc7189407cb136109a1b24a"
+    },
+    "data/README.md": {
+      "blob_hash": "f073fb2fe27c8c34fc70bb3c47f9b283c2183508fd4dc56fe129202c723b59a4"
+    },
+    "data/storage/.gitkeep": {
+      "blob_hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "data/storage/chunks.json": {
+      "blob_hash": "4393443494d3e5e2e6c60f07d014d081bc54ecd42fc31d6350e5e20c7d2563e2"
+    },
+    "data/storage/communities.json": {
+      "blob_hash": "466bf81f8cbdce8520e8a7feb053f1efc03eeee648705563d970f331c2df4581"
+    },
+    "data/storage/entities.json": {
+      "blob_hash": "90d4766d1a6a4ded1bbcb274e45cbe385d72129efaf3514b07d01526b4d52074"
+    },
+    "data/storage/faiss_indices/chunks.index": {
+      "blob_hash": "12ea10f4b73f5a960457868bbf0e7e7b45d89ea514d5559c9734ae8badf8c3bf"
+    },
+    "data/storage/faiss_indices/chunks_meta.json": {
+      "blob_hash": "4393443494d3e5e2e6c60f07d014d081bc54ecd42fc31d6350e5e20c7d2563e2"
+    },
+    "data/storage/faiss_indices/communities.index": {
+      "blob_hash": "477fa4cfa8f9a36df2870324b02b9267e06d89848a6d69ce64546efe24efc530"
+    },
+    "data/storage/faiss_indices/communities_meta.json": {
+      "blob_hash": "4a79bbd941dedbfbffd520df6e811ee7e27b6b1a877314e691c2cf3860de39c8"
+    },
+    "data/storage/faiss_indices/entities.index": {
+      "blob_hash": "b843671a0a69f7a1a735662207f52070faec2b4f3c55b3685c620d42b04e526a"
+    },
+    "data/storage/faiss_indices/entities_meta.json": {
+      "blob_hash": "97bac04f08ceb14c3ca1a839215ebd37696f7fabc1c0934fb047650e13fe15cf"
+    },
+    "data/storage/knowledge_graph.json": {
+      "blob_hash": "9f6688b2201d2acd86a53eea45614de169d2b7167d5eb10a346f33382dd8e60c"
+    },
+    "data/uploads/.gitkeep": {
+      "blob_hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "data/uploads/RESUME_ABHIJIT (3).pdf": {
+      "blob_hash": "1474e4885ee42e6b8bfa3e65c00b0f07a098aefb6ef64ba766f483ec860482cb"
+    },
+    "data/uploads/computing_history.txt": {
+      "blob_hash": "4d9146622a96078448a3ad262eeb70607fb107060c734d5b1c9af997c922615b"
+    },
+    "frontend/README.md": {
+      "blob_hash": "e1a758064693aff841619586c1e83df0439c220a88c0486d93ee78f38035ccb0"
+    },
+    "frontend/index.html": {
+      "blob_hash": "50a4341bf830163e3c46c4ec6b8a59100bd6ede9d3615f416f8b8e49508135fe"
+    },
+    "frontend/package-lock.json": {
+      "blob_hash": "fe0479b4c9e215085d80212418b26dc42f3d20e6ef1294bd603803e032690090"
+    },
+    "frontend/package.json": {
+      "blob_hash": "fcd01e7ecd5eb9930f7b909ef9707e3b28127c8db80cd2347341fc1709a87fec"
+    },
+    "frontend/src/App.jsx": {
+      "blob_hash": "cdd48664718ab6fb66ad8efb0c7b0cff152f76102b7156c887218fe3b37b2dd6"
+    },
+    "frontend/src/api/client.js": {
+      "blob_hash": "2530bb6f08f508bcb34deb703ec19b37c3d7c1111aa58f50ee1c9915a96dac4c"
+    },
+    "frontend/src/components/Cursor.jsx": {
+      "blob_hash": "26ea9c4396a23eebff48f8f6c867b63bc9e17ebafba8c358f2400da2b481384e"
+    },
+    "frontend/src/components/ErrorBanner.jsx": {
+      "blob_hash": "3ef2500e19562dd535a76ef84d26d6c118a85236d4c8997b8ef8bfbbf0de1b65"
+    },
+    "frontend/src/components/GraphView.jsx": {
+      "blob_hash": "13df006d899eb9449b5235d45ccd90eee3a83ca08c8ae2513dbef3653537a1a6"
+    },
+    "frontend/src/components/LoadingVeil.jsx": {
+      "blob_hash": "1f1f995c13cf2d0709f060e2a4ae0eb0417d1b6efc67cd5c838dcc5d5704c2e9"
+    },
+    "frontend/src/components/MagneticButton.jsx": {
+      "blob_hash": "774aa994971dc50c12400568f4ecd8c38f8aea91eba7f7fc408ae58fcdc1529d"
+    },
+    "frontend/src/components/Navbar.jsx": {
+      "blob_hash": "d5a422d338c284ad54a797789a1103ad7568ddd3b6a748e049b2c6f4f3331521"
+    },
+    "frontend/src/components/Reveal.jsx": {
+      "blob_hash": "0bacc20623f309aa8f5d5208ae02ad23e3597a70a223198693da9d4ce1b6fe06"
+    },
+    "frontend/src/components/SourceCard.jsx": {
+      "blob_hash": "29eeccf0994a09c32f5b3a7406755f5d6a64eb854f22abc4a7aabc80129238ca"
+    },
+    "frontend/src/components/Spinner.jsx": {
+      "blob_hash": "8ee1be5ee5bc612b96781eaded56af82baa00eddfc2360fca5f20f0009f0b17f"
+    },
+    "frontend/src/components/StatusBadge.jsx": {
+      "blob_hash": "4eab02ecd4747f5dcbc2d54157e889b96a7c012f8cdb5dd009c91b4af23bdc32"
+    },
+    "frontend/src/engine/chequeredDissolve.jsx": {
+      "blob_hash": "85c31df24c26425832887319db7a3f03b9a919470cd7377084f6a44106e21224"
+    },
+    "frontend/src/engine/contourCanvas.jsx": {
+      "blob_hash": "ec2366aa7b23fc0fa207941fce0529099e63ee7f0b74c1eaecf8cfdeb6356c2d"
+    },
+    "frontend/src/engine/readToken.js": {
+      "blob_hash": "3025afd7bd95bf5c9975371cb66463977836cfae00198cdf692350edd586a587"
+    },
+    "frontend/src/engine/scrollTrigger.js": {
+      "blob_hash": "ee0616157a426d29608128801c741a6b470f2cac00018363b41ba567e33fee8e"
+    },
+    "frontend/src/engine/spring.js": {
+      "blob_hash": "0d710840d31f35f32a8459c4648494acf081a8cc6410819126a10f4b7f4f25fa"
+    },
+    "frontend/src/engine/textReveal.jsx": {
+      "blob_hash": "457a272cd0bbb52d7c86f646b3be7917fde60ae5d86727d3688f85eeb8bf49ca"
+    },
+    "frontend/src/engine/ticker.js": {
+      "blob_hash": "c1c726f62aa22c4e1d13bba4a0d2e229c7048ee21b4b61f8bda167a094eee900"
+    },
+    "frontend/src/engine/useStickyStack.js": {
+      "blob_hash": "834ba51239c99fd03bb7fc097ce1e7373fc54df84228ab589e29239a4b91da17"
+    },
+    "frontend/src/hooks/useMousePosition.js": {
+      "blob_hash": "8a70fd7502e809d8f0ce6941eeb0e5fd8673cd9c9ddf0ebc0949575edfd98c11"
+    },
+    "frontend/src/hooks/usePolling.js": {
+      "blob_hash": "8d919bfdfafb6125d72720a686c562fee6b657ba496d1124730731a3ed7c406b"
+    },
+    "frontend/src/main.jsx": {
+      "blob_hash": "bb0161bd9209fe19eb9a8fa52e100746020215ae30fdd47f0565a715d2cb4b7a"
+    },
+    "frontend/src/pages/Ask.jsx": {
+      "blob_hash": "7ac7ab9aa095dd05646ed80ad13f2f988a280a3a5a49740e5ef7f6b3cacfe5f9"
+    },
+    "frontend/src/pages/Evaluation.jsx": {
+      "blob_hash": "03a6633df49f16dcdbbcdfa7d7a6dfd160a94dc77a0b02659b8cebb26631733c"
+    },
+    "frontend/src/pages/GraphExplorer.jsx": {
+      "blob_hash": "e36d400ee4e7080346ff84c2fbf082d374fbd089ba83d789538961752128730e"
+    },
+    "frontend/src/pages/UploadIndex.jsx": {
+      "blob_hash": "31220674ab0bfc5f878b6f3a00acbfd036606eacf88df53586f5acd57355d44b"
+    },
+    "frontend/src/pages/home/CircuitBlock.jsx": {
+      "blob_hash": "c6efb65a3bd377a9242adc7ef030c15609c7feec97d0e026d5eead75e7ec19d4"
+    },
+    "frontend/src/pages/home/HeroBlock.jsx": {
+      "blob_hash": "054f9551d1bdc9cc02aa5967aa8d915abcd4ab2dc51f9f308589ae7d732d969a"
+    },
+    "frontend/src/pages/home/HeroScene.jsx": {
+      "blob_hash": "123e1d244074c3eb2b01da45ba3e658152504617c88bfa92af7bf78bc8bd86fe"
+    },
+    "frontend/src/pages/home/Home.jsx": {
+      "blob_hash": "f413ac2dfa92bf97b7ea4a1b38b998e5492ea606d0b8596c89cfb12f27d2d7d5"
+    },
+    "frontend/src/pages/home/QueryBlock.jsx": {
+      "blob_hash": "7842fcb3035b83e24738bf266325663d850852224aacfa160ceecc5a8354c0ef"
+    },
+    "frontend/src/pages/home/SignoffBlock.jsx": {
+      "blob_hash": "45a0c70cac33a3667bb00da45b91160698c7c2cf9473b8ecd78402fc6432779e"
+    },
+    "frontend/src/pages/home/TimelineBlock.jsx": {
+      "blob_hash": "53ccd73d839b4793654154c588599c4cb924c7f4d9a66ae9cc69353edb561a0e"
+    },
+    "frontend/src/styles/base.css": {
+      "blob_hash": "b500e4e9151849780ee1f9510a7167a66f5915f72f2da2bff6fc092199e939b9"
+    },
+    "frontend/src/styles/components.css": {
+      "blob_hash": "7b6862fda122435a9431b4d137d35f68c7f51f8bdd159976ff8eb16eb5c4ac0f"
+    },
+    "frontend/src/styles/cursor.css": {
+      "blob_hash": "a65d46e76aa674ce95981f7d8e2d3d392fe8baef1590fdf630aa3c2a6cffd2ec"
+    },
+    "frontend/src/styles/tokens.css": {
+      "blob_hash": "942df5d67dd2ca45b01f61982c6eac2156497b6154065747c906c813be27b9a6"
+    },
+    "frontend/vite.config.js": {
+      "blob_hash": "daf53336a96e2e14dd1d0b8d722646ea9d152d42ac0a2575c4497dfa1d036aba"
+    },
+    "graph.json": {
+      "blob_hash": "2efead57fecb9fb62b2dbcd16750db27f7bfbae5ed8712366d076f699cc899c0"
+    },
+    "models/README.md": {
+      "blob_hash": "7a8336394b4ae323d72acee067c364f1741e3779a8761f177857f3a135a03559"
+    },
+    "models/__init__.py": {
+      "blob_hash": "fbfb2afd05d940be55da3d0b0ba7b41489f40b155a01e8a4f038faaa62010d97"
+    },
+    "models/cache.py": {
+      "blob_hash": "a2fbd778f181fbad6ee75fcb575b4d7dd14474746241b24281f03fc3d555824f"
+    },
+    "models/config.py": {
+      "blob_hash": "27088f4294addd37dba3da2c6c40ca445e8046dd421c11f138517c26594ebb7f"
+    },
+    "models/llm.py": {
+      "blob_hash": "bb02db7478412fdeffe4458cf30d29f55c56fd8cb40efbbeae10885e03e3fbc1"
+    },
+    "models/prompts.py": {
+      "blob_hash": "a7931339c017d15ce87e3f4424462a4372d7c0c6f12fa51dd4c1dc7bb295fd8d"
+    },
+    "models/schemas.py": {
+      "blob_hash": "748b05b97897aabd5b880f84664209743b3fee58cd48933f9ff9a7e34d042f05"
+    },
+    "package-lock.json": {
+      "blob_hash": "95aace153d70efeeea03d53e4a2a6eedb4194ce46bbc6c6ead1e440ab62a2bcd"
+    },
+    "requirements.txt": {
+      "blob_hash": "4ff39ff5cefaf97f26f1c6a9611b8bed3f476214448516a1103e46bfc82511f2"
+    },
+    "rusty_implementation.md": {
+      "blob_hash": "ee0e9bcec1259d9a0a4fe9b9a84c569dbe8a97ef890e877a49597f99a3c9c952"
+    }
+  }
+}

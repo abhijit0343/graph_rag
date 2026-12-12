@@ -1,0 +1,175 @@
+[
+  {
+    "id": 0,
+    "title": "Generative AI and Machine Learning Community",
+    "summary": "This community revolves around the intersection of generative AI and machine learning, with a focus on deep learning libraries such as TensorFlow and Keras. Python is a key programming language used in this community, with popular libraries like Pandas and NumPy. Generative AI is related to computer vision and object-oriented programming, and is used in various applications including Java and React.js. The community also highlights the importance of version control systems like Git and integrated development environments like VS Code. Overall, this community showcases the exciting developments in the field of generative AI and its applications in machine learning.",
+    "nodes": [
+      "TensorFlow",
+      "Scikit-Learn",
+      "JavaScript",
+      "Express.js",
+      "Git",
+      "Python",
+      "Pandas",
+      "ES6+",
+      "NumPy",
+      "Predictive Modeling",
+      "C",
+      "Keras",
+      "Jupyter Notebooks",
+      "VS Code",
+      "Generative AI",
+      "React.js",
+      "Computer Vision",
+      "Java",
+      "Object-Oriented Programming"
+    ],
+    "node_count": 19
+  },
+  {
+    "id": 1,
+    "title": "Inventing the World Wide Web",
+    "summary": "The World Wide Web community revolves around the invention of the World Wide Web by Tim Berners-Lee, a British computer scientist. CERN, where Berners-Lee worked, played a significant role in the development of the Web, publishing the first website and collaborating with Robert Cailliau, a Belgian systems engineer. The Web is part of the broader field of digital computing and relies on technologies such as HyperText Markup Language, Uniform Resource Identifiers, and Hypertext Transfer Protocol, all of which were designed by Berners-Lee. Additionally, CERN utilized NeXT computers in its operations. The Web's invention marked a significant milestone in the history of the internet, transforming the way people access and share information. This community highlights the intersection of technology, innovation, and collaboration that led to the creation of the World Wide Web.",
+    "nodes": [
+      "CERN",
+      "World Wide Web",
+      "HyperText Markup Language",
+      "Uniform Resource Identifiers",
+      "Digital Computing",
+      "Tim Berners-Lee",
+      "Geneva",
+      "Hypertext Transfer Protocol",
+      "Robert Cailliau",
+      "WorldWideWeb",
+      "NeXT"
+    ],
+    "node_count": 11
+  },
+  {
+    "id": 2,
+    "title": "National Institute of Technology Durgapur Community",
+    "summary": "The National Institute of Technology Durgapur community revolves around the institution's various departments, research labs, and colleges. Dr. B.C. Roy, a notable figure, has a strong connection to the community, having attended and worked at the institution. The community also highlights the intersection of technology and engineering, with fields like Computer Science and Engineering being offered at the institution. The Systems Research Lab, part of the Department of Computer Science & Engineering, is a key research entity. Overall, the community showcases the intricate relationships between institutions, departments, and individuals in the field of engineering and technology.",
+    "nodes": [
+      "Department of Computer Science & Engineering",
+      "2024-2028",
+      "National Institute of Technology Durgapur",
+      "Engineering",
+      "Systems Research Lab",
+      "Dr. B.C. Roy Engineering College",
+      "Computer Science",
+      "2026-2027",
+      "NIT Durgapur"
+    ],
+    "node_count": 9
+  },
+  {
+    "id": 3,
+    "title": "Decentralized Collaboration Ecosystem",
+    "summary": "The decentralized collaboration ecosystem is a complex network of interconnected concepts that transform international communication and global knowledge sharing. At its core, modern digital collaboration is the result of the intersection of decentralized protocols, open standards, and hyperlinked document architectures. Decentralized protocols and open standards are fundamental to unifying disparate networking standards, while hyperlinked document architectures provide the infrastructure for this unification. The global hypermedia system, a unified system of networking standards, is a key outcome of this ecosystem, enabling worldwide knowledge sharing and international communication. This ecosystem has transformed the way people collaborate and share knowledge globally, fostering a more interconnected and decentralized world.",
+    "nodes": [
+      "modern digital collaboration",
+      "decentralized protocols",
+      "open standards",
+      "international communication",
+      "worldwide knowledge sharing",
+      "global hypermedia system",
+      "hyperlinked document architectures"
+    ],
+    "node_count": 7
+  },
+  {
+    "id": 4,
+    "title": "AI in Formula 1 Simulation",
+    "summary": "The AI in Formula 1 Simulation community revolves around the application of Artificial Neural Networks (ANN) in simulating car performance. Abhijit Karmakar, an AI & Machine Learning Specialist, developed a computer vision application utilizing OpenCV, which is hosted on GitHub. The ANN model is used to simulate Formula 1 car performance and is also hosted on GitHub. Abhijit's work on this project is showcased on both GitHub and LinkedIn, highlighting his professional networking and collaboration skills. Additionally, Abhijit's affiliation with NIT demonstrates his involvement in research initiatives, further solidifying the connection between AI and Formula 1 simulation.",
+    "nodes": [
+      "ANN",
+      "OpenCV",
+      "Abhijit Karmakar",
+      "GitHub",
+      "Formula 1",
+      "LinkedIn",
+      "NIT"
+    ],
+    "node_count": 7
+  },
+  {
+    "id": 5,
+    "title": "Founders of TCP/IP",
+    "summary": "The community revolves around the development of TCP/IP, a networking protocol established by Vint Cerf and Bob Kahn. Both Cerf and Kahn made significant contributions to the development of ARPANET, a packet-switching network that laid the foundation for TCP/IP. Their collaborative work led to the creation of TCP/IP, which has become a standard for internet communication. The relationships between these entities highlight the interconnectedness of their contributions, demonstrating the impact of their work on modern networking. This community showcases the importance of collaboration and innovation in shaping the internet as we know it today.",
+    "nodes": [
+      "Vint Cerf",
+      "Bob Kahn",
+      "TCP/IP",
+      "ARPANET"
+    ],
+    "node_count": 4
+  },
+  {
+    "id": 6,
+    "title": "NeuroScan AI Research Network",
+    "summary": "The NeuroScan AI community revolves around the research project exploring deep CNN feature representations on brain MRI scans. Sujoy Saha, a researcher, oversees the Digital Twin project, which analyzes pollution data in kitchen environments. NeuroScan AI is the project that Digital Twin is a part of, and Sujoy Saha developed NeuroScan AI for his supervision. This network highlights the intersection of AI, brain imaging, and environmental data analysis, showcasing the innovative applications of research in these fields.",
+    "nodes": [
+      "NeuroScan AI",
+      "Sujoy Saha",
+      "Digital Twin"
+    ],
+    "node_count": 3
+  },
+  {
+    "id": 7,
+    "title": "PyTorch, EfficientNet-B0",
+    "summary": "This small cluster consists of 2 entity(s): PyTorch, EfficientNet-B0. Key descriptions: Deep learning framework used for EfficientNet-B0 model. Library for deep learning. Deep learning model used for real-time inference.",
+    "nodes": [
+      "PyTorch",
+      "EfficientNet-B0"
+    ],
+    "node_count": 2
+  },
+  {
+    "id": 8,
+    "title": "Tailwind CSS, React",
+    "summary": "This small cluster consists of 2 entity(s): Tailwind CSS, React. Key descriptions: CSS framework used for styling. CSS framework. Frontend framework used for responsive UI.",
+    "nodes": [
+      "Tailwind CSS",
+      "React"
+    ],
+    "node_count": 2
+  },
+  {
+    "id": 9,
+    "title": "Express, Node.js",
+    "summary": "This small cluster consists of 2 entity(s): Express, Node.js. Key descriptions: Node.js framework used for building backend API. JavaScript runtime environment used for backend processing. JavaScript runtime environment.",
+    "nodes": [
+      "Express",
+      "Node.js"
+    ],
+    "node_count": 2
+  },
+  {
+    "id": 10,
+    "title": "Artificial Neural Network",
+    "summary": "This small cluster consists of 1 entity(s): Artificial Neural Network. Key descriptions: Machine learning model used for prediction and simulation. Type of neural network used in machine learning",
+    "nodes": [
+      "Artificial Neural Network"
+    ],
+    "node_count": 1
+  },
+  {
+    "id": 11,
+    "title": "Convolutional Neural Networks (CNN)",
+    "summary": "This small cluster consists of 1 entity(s): Convolutional Neural Networks (CNN). Key descriptions: Type of neural network used in computer vision",
+    "nodes": [
+      "Convolutional Neural Networks (CNN)"
+    ],
+    "node_count": 1
+  },
+  {
+    "id": 12,
+    "title": "Deep Learning",
+    "summary": "This small cluster consists of 1 entity(s): Deep Learning. Key descriptions: Subfield of machine learning using neural networks",
+    "nodes": [
+      "Deep Learning"
+    ],
+    "node_count": 1
+  }
+]

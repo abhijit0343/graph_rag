@@ -1,0 +1,757 @@
+[
+  {
+    "name": "World Wide Web",
+    "type": "TECHNOLOGY",
+    "description": "Information system Information system invented by Tim Berners-Lee.",
+    "chunk_ids": [
+      "computing_history.txt_c0000",
+      "computing_history.txt_c0002",
+      "computing_history.txt_c0001",
+      "computing_history.txt_c0003"
+    ],
+    "aliases": [
+      "World Wide Web"
+    ]
+  },
+  {
+    "name": "Digital Computing",
+    "type": "CONCEPT",
+    "description": "Field of computer science",
+    "chunk_ids": [
+      "computing_history.txt_c0000"
+    ],
+    "aliases": [
+      "Digital Computing"
+    ]
+  },
+  {
+    "name": "Tim Berners-Lee",
+    "type": "PERSON",
+    "description": "British computer scientist who invented the World Wide Web. Scientist who invented the World Wide Web and created HTML and HTTP.",
+    "chunk_ids": [
+      "computing_history.txt_c0002",
+      "computing_history.txt_c0001"
+    ],
+    "aliases": [
+      "Tim Berners-Lee"
+    ]
+  },
+  {
+    "name": "CERN",
+    "type": "ORGANIZATION",
+    "description": "European Organization for Nuclear Research. European research organization",
+    "chunk_ids": [
+      "computing_history.txt_c0003",
+      "computing_history.txt_c0001"
+    ],
+    "aliases": [
+      "CERN"
+    ]
+  },
+  {
+    "name": "Geneva",
+    "type": "LOCATION",
+    "description": "City in Switzerland.",
+    "chunk_ids": [
+      "computing_history.txt_c0001"
+    ],
+    "aliases": [
+      "Geneva"
+    ]
+  },
+  {
+    "name": "HyperText Markup Language",
+    "type": "TECHNOLOGY",
+    "description": "Markup language used in the World Wide Web.",
+    "chunk_ids": [
+      "computing_history.txt_c0002"
+    ],
+    "aliases": [
+      "HyperText Markup Language"
+    ]
+  },
+  {
+    "name": "Hypertext Transfer Protocol",
+    "type": "TECHNOLOGY",
+    "description": "Protocol used in the World Wide Web.",
+    "chunk_ids": [
+      "computing_history.txt_c0002"
+    ],
+    "aliases": [
+      "Hypertext Transfer Protocol"
+    ]
+  },
+  {
+    "name": "Uniform Resource Identifiers",
+    "type": "TECHNOLOGY",
+    "description": "Resource identification system used in the World Wide Web.",
+    "chunk_ids": [
+      "computing_history.txt_c0002"
+    ],
+    "aliases": [
+      "Uniform Resource Identifiers"
+    ]
+  },
+  {
+    "name": "WorldWideWeb",
+    "type": "TECHNOLOGY",
+    "description": "First web browser and editor developed by Tim Berners-Lee.",
+    "chunk_ids": [
+      "computing_history.txt_c0002"
+    ],
+    "aliases": [
+      "WorldWideWeb"
+    ]
+  },
+  {
+    "name": "Robert Cailliau",
+    "type": "PERSON",
+    "description": "Belgian systems engineer at CERN",
+    "chunk_ids": [
+      "computing_history.txt_c0003"
+    ],
+    "aliases": [
+      "Robert Cailliau"
+    ]
+  },
+  {
+    "name": "NeXT",
+    "type": "TECHNOLOGY",
+    "description": "Computer manufacturer",
+    "chunk_ids": [
+      "computing_history.txt_c0003"
+    ],
+    "aliases": [
+      "NeXT"
+    ]
+  },
+  {
+    "name": "ARPANET",
+    "type": "TECHNOLOGY",
+    "description": "Packet-switching network developed in the late 1960s.",
+    "chunk_ids": [
+      "computing_history.txt_c0004"
+    ],
+    "aliases": [
+      "ARPANET"
+    ]
+  },
+  {
+    "name": "Vint Cerf",
+    "type": "PERSON",
+    "description": "Computer scientist who contributed to the development of ARPANET and TCP/IP.",
+    "chunk_ids": [
+      "computing_history.txt_c0004"
+    ],
+    "aliases": [
+      "Vint Cerf"
+    ]
+  },
+  {
+    "name": "Bob Kahn",
+    "type": "PERSON",
+    "description": "Computer scientist who contributed to the development of ARPANET and TCP/IP.",
+    "chunk_ids": [
+      "computing_history.txt_c0004"
+    ],
+    "aliases": [
+      "Bob Kahn"
+    ]
+  },
+  {
+    "name": "TCP/IP",
+    "type": "TECHNOLOGY",
+    "description": "Networking protocols established by Vint Cerf and Bob Kahn.",
+    "chunk_ids": [
+      "computing_history.txt_c0004"
+    ],
+    "aliases": [
+      "TCP/IP"
+    ]
+  },
+  {
+    "name": "decentralized protocols",
+    "type": "CONCEPT",
+    "description": "Fundamental technologies for unifying disparate networking standards.",
+    "chunk_ids": [
+      "computing_history.txt_c0005"
+    ],
+    "aliases": [
+      "decentralized protocols"
+    ]
+  },
+  {
+    "name": "open standards",
+    "type": "CONCEPT",
+    "description": "Key principles for unifying disparate networking standards.",
+    "chunk_ids": [
+      "computing_history.txt_c0005"
+    ],
+    "aliases": [
+      "open standards"
+    ]
+  },
+  {
+    "name": "hyperlinked document architectures",
+    "type": "CONCEPT",
+    "description": "Fundamental technologies for unifying disparate networking standards.",
+    "chunk_ids": [
+      "computing_history.txt_c0005"
+    ],
+    "aliases": [
+      "hyperlinked document architectures"
+    ]
+  },
+  {
+    "name": "international communication",
+    "type": "CONCEPT",
+    "description": "Area transformed by the intersection of decentralized protocols, open standards, and hyperlinked document architectures.",
+    "chunk_ids": [
+      "computing_history.txt_c0005"
+    ],
+    "aliases": [
+      "international communication"
+    ]
+  },
+  {
+    "name": "global hypermedia system",
+    "type": "CONCEPT",
+    "description": "Accessible system unifying disparate networking standards.",
+    "chunk_ids": [
+      "computing_history.txt_c0005"
+    ],
+    "aliases": [
+      "global hypermedia system"
+    ]
+  },
+  {
+    "name": "modern digital collaboration",
+    "type": "CONCEPT",
+    "description": "Result of the intersection of decentralized protocols, open standards, and hyperlinked document architectures.",
+    "chunk_ids": [
+      "computing_history.txt_c0005"
+    ],
+    "aliases": [
+      "modern digital collaboration"
+    ]
+  },
+  {
+    "name": "worldwide knowledge sharing",
+    "type": "CONCEPT",
+    "description": "Established infrastructure for the intersection of decentralized protocols, open standards, and hyperlinked document architectures.",
+    "chunk_ids": [
+      "computing_history.txt_c0005"
+    ],
+    "aliases": [
+      "worldwide knowledge sharing"
+    ]
+  },
+  {
+    "name": "Abhijit Karmakar",
+    "type": "PERSON",
+    "description": "AI & Machine Learning Specialist Developer of the computer vision application",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0000",
+      "RESUME_ABHIJIT (3).pdf_c0004"
+    ],
+    "aliases": [
+      "Abhijit Karmakar",
+      "Abhijit"
+    ]
+  },
+  {
+    "name": "NIT Durgapur",
+    "type": "ORGANIZATION",
+    "description": "Institution where Abhijit Karmakar conducted a research internship City in India where Dr. B.C. Roy Engineering College is located.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0000",
+      "RESUME_ABHIJIT (3).pdf_c0001"
+    ],
+    "aliases": [
+      "NIT Durgapur",
+      "Durgapur"
+    ]
+  },
+  {
+    "name": "GitHub",
+    "type": "PLATFORM",
+    "description": "Social platform for developers and researchers Web-based platform for version control and collaboration. Web-based platform for version control and collaboration",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0000",
+      "RESUME_ABHIJIT (3).pdf_c0003",
+      "RESUME_ABHIJIT (3).pdf_c0005",
+      "RESUME_ABHIJIT (3).pdf_c0004"
+    ],
+    "aliases": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "LinkedIn",
+    "type": "PLATFORM",
+    "description": "Professional networking platform",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0000"
+    ],
+    "aliases": [
+      "LinkedIn"
+    ]
+  },
+  {
+    "name": "Dr. B.C. Roy Engineering College",
+    "type": "ORGANIZATION",
+    "description": "Engineering college in Durgapur where Dr. B.C. Roy studied.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0001"
+    ],
+    "aliases": [
+      "Dr. B.C. Roy Engineering College"
+    ]
+  },
+  {
+    "name": "National Institute of Technology Durgapur",
+    "type": "ORGANIZATION",
+    "description": "Research institution in Durgapur where Dr. B.C. Roy worked as a Research Intern.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0001"
+    ],
+    "aliases": [
+      "National Institute of Technology Durgapur"
+    ]
+  },
+  {
+    "name": "Systems Research Lab",
+    "type": "ORGANIZATION",
+    "description": "Research lab within the Department of Computer Science & Engineering at National Institute of Technology Durgapur.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0001"
+    ],
+    "aliases": [
+      "Systems Research Lab"
+    ]
+  },
+  {
+    "name": "Department of Computer Science & Engineering",
+    "type": "ORGANIZATION",
+    "description": "Department within National Institute of Technology Durgapur where the Systems Research Lab is located.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0001"
+    ],
+    "aliases": [
+      "Department of Computer Science & Engineering"
+    ]
+  },
+  {
+    "name": "Computer Science",
+    "type": "FIELD",
+    "description": "Field of study at National Institute of Technology Durgapur.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0001"
+    ],
+    "aliases": [
+      "Computer Science"
+    ]
+  },
+  {
+    "name": "Engineering",
+    "type": "FIELD",
+    "description": "Field of study at Dr. B.C. Roy Engineering College and National Institute of Technology Durgapur.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0001"
+    ],
+    "aliases": [
+      "Engineering"
+    ]
+  },
+  {
+    "name": "Sujoy Saha",
+    "type": "PERSON",
+    "description": "Researcher supervising the Digital Twin project.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0002"
+    ],
+    "aliases": [
+      "Sujoy Saha"
+    ]
+  },
+  {
+    "name": "Digital Twin",
+    "type": "CONCEPT",
+    "description": "Research project focused on pollution data analysis in kitchen environments.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0002"
+    ],
+    "aliases": [
+      "Digital Twin"
+    ]
+  },
+  {
+    "name": "NeuroScan AI",
+    "type": "PROJECT",
+    "description": "Research project exploring deep CNN feature representations on brain MRI scans.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0002"
+    ],
+    "aliases": [
+      "NeuroScan AI"
+    ]
+  },
+  {
+    "name": "EfficientNet-B0",
+    "type": "TECHNOLOGY",
+    "description": "Deep learning model used for real-time inference.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0003"
+    ],
+    "aliases": [
+      "EfficientNet-B0"
+    ]
+  },
+  {
+    "name": "PyTorch",
+    "type": "TECHNOLOGY",
+    "description": "Deep learning framework used for EfficientNet-B0 model. Library for deep learning.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0003",
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "PyTorch"
+    ]
+  },
+  {
+    "name": "React",
+    "type": "TECHNOLOGY",
+    "description": "Frontend framework used for responsive UI.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0003"
+    ],
+    "aliases": [
+      "React"
+    ]
+  },
+  {
+    "name": "Tailwind CSS",
+    "type": "TECHNOLOGY",
+    "description": "CSS framework used for styling. CSS framework.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0003",
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "name": "Node.js",
+    "type": "TECHNOLOGY",
+    "description": "JavaScript runtime environment used for backend processing. JavaScript runtime environment.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0003",
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Node.js"
+    ]
+  },
+  {
+    "name": "Express",
+    "type": "TECHNOLOGY",
+    "description": "Node.js framework used for building backend API.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0003"
+    ],
+    "aliases": [
+      "Express"
+    ]
+  },
+  {
+    "name": "Artificial Neural Network",
+    "type": "CONCEPT",
+    "description": "Machine learning model used for prediction and simulation. Type of neural network used in machine learning",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0003",
+      "RESUME_ABHIJIT (3).pdf_c0004"
+    ],
+    "aliases": [
+      "Artificial Neural Networks (ANN)",
+      "Artificial Neural Network"
+    ]
+  },
+  {
+    "name": "Formula 1",
+    "type": "CONCEPT",
+    "description": "Automotive racing competition.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0003"
+    ],
+    "aliases": [
+      "Formula 1"
+    ]
+  },
+  {
+    "name": "ANN",
+    "type": "CONCEPT",
+    "description": "Artificial Neural Network model used for simulation.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0003"
+    ],
+    "aliases": [
+      "ANN"
+    ]
+  },
+  {
+    "name": "OpenCV",
+    "type": "TECHNOLOGY",
+    "description": "Computer Vision library used in the application Computer vision library.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0004",
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "OpenCV"
+    ]
+  },
+  {
+    "name": "Convolutional Neural Networks (CNN)",
+    "type": "CONCEPT",
+    "description": "Type of neural network used in computer vision",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0004"
+    ],
+    "aliases": [
+      "Convolutional Neural Networks (CNN)"
+    ]
+  },
+  {
+    "name": "Deep Learning",
+    "type": "CONCEPT",
+    "description": "Subfield of machine learning using neural networks",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0004"
+    ],
+    "aliases": [
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "NIT",
+    "type": "ORGANIZATION",
+    "description": "National Institute of Technology",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0004"
+    ],
+    "aliases": [
+      "NIT"
+    ]
+  },
+  {
+    "name": "Generative AI",
+    "type": "CONCEPT",
+    "description": "Artificial intelligence technique that generates new data.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Generative AI"
+    ]
+  },
+  {
+    "name": "Predictive Modeling",
+    "type": "CONCEPT",
+    "description": "Statistical technique used to make predictions.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Predictive Modeling"
+    ]
+  },
+  {
+    "name": "Computer Vision",
+    "type": "CONCEPT",
+    "description": "Field of study that deals with the interaction between computers and visual information.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Computer Vision"
+    ]
+  },
+  {
+    "name": "Python",
+    "type": "PROGRAMMING_LANGUAGE",
+    "description": "High-level programming language.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Python"
+    ]
+  },
+  {
+    "name": "Java",
+    "type": "PROGRAMMING_LANGUAGE",
+    "description": "Object-oriented programming language.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Java"
+    ]
+  },
+  {
+    "name": "C",
+    "type": "PROGRAMMING_LANGUAGE",
+    "description": "Low-level programming language.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "C"
+    ]
+  },
+  {
+    "name": "Object-Oriented Programming",
+    "type": "CONCEPT",
+    "description": "Programming paradigm that organizes software design around objects and their interactions.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Object-Oriented Programming"
+    ]
+  },
+  {
+    "name": "React.js",
+    "type": "WEB_TECHNOLOGY",
+    "description": "JavaScript library for building user interfaces.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "React.js"
+    ]
+  },
+  {
+    "name": "Express.js",
+    "type": "WEB_TECHNOLOGY",
+    "description": "Node.js web application framework.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Express.js"
+    ]
+  },
+  {
+    "name": "JavaScript",
+    "type": "PROGRAMMING_LANGUAGE",
+    "description": "High-level programming language.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "JavaScript"
+    ]
+  },
+  {
+    "name": "ES6+",
+    "type": "PROGRAMMING_LANGUAGE_VERSION",
+    "description": "Version of JavaScript.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "ES6+"
+    ]
+  },
+  {
+    "name": "NumPy",
+    "type": "DATA_LIBRARY",
+    "description": "Library for efficient numerical computation.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "NumPy"
+    ]
+  },
+  {
+    "name": "Pandas",
+    "type": "DATA_LIBRARY",
+    "description": "Library for data manipulation and analysis.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Pandas"
+    ]
+  },
+  {
+    "name": "Scikit-Learn",
+    "type": "DATA_LIBRARY",
+    "description": "Library for machine learning.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Scikit-Learn"
+    ]
+  },
+  {
+    "name": "TensorFlow",
+    "type": "DATA_LIBRARY",
+    "description": "Library for deep learning.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "TensorFlow"
+    ]
+  },
+  {
+    "name": "Keras",
+    "type": "DATA_LIBRARY",
+    "description": "Library for deep learning.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Keras"
+    ]
+  },
+  {
+    "name": "Git",
+    "type": "TOOL",
+    "description": "Version control system.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Git"
+    ]
+  },
+  {
+    "name": "VS Code",
+    "type": "EDITOR",
+    "description": "Integrated development environment.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "VS Code"
+    ]
+  },
+  {
+    "name": "Jupyter Notebooks",
+    "type": "EDITOR",
+    "description": "Interactive computing environment.",
+    "chunk_ids": [
+      "RESUME_ABHIJIT (3).pdf_c0005"
+    ],
+    "aliases": [
+      "Jupyter Notebooks"
+    ]
+  }
+]

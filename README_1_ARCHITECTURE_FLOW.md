@@ -155,5 +155,6 @@ The project's documentation is divided into specialized, modular README files co
 | **Dual Retrieval Engine** | `backend/retrieval/README.md` | [Retrieval Guide](file:///d:/agentic%20ai/graph_rag/backend/retrieval/README.md) |
 | **REST API Specification** | `backend/api/README.md` | [API Guide](file:///d:/agentic%20ai/graph_rag/backend/api/README.md) |
 | **Evaluation Benchmark** | `backend/evaluation/README.md` | [Evaluation Guide](file:///d:/agentic%20ai/graph_rag/backend/evaluation/README.md) |
+| **Data Layer & Artifact Storage** | `data/README.md` | [Data Guide](file:///d:/agentic%20ai/graph_rag/data/README.md) |
 | **Motion & Editorial Frontend** | `frontend/README.md` | [Frontend Guide](file:///d:/agentic%20ai/graph_rag/frontend/README.md) |
 

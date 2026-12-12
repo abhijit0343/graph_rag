@@ -17,6 +17,7 @@ For a guided, step-by-step reading flow designed for new developers and engineer
 * 🔍 **Dual Retrieval Engine**: [`backend/retrieval/README.md`](file:///d:/agentic%20ai/graph_rag/backend/retrieval/README.md) — LLM semantic query router, 2-hop local BFS search, hierarchical community Map-Reduce global search, and naive baseline.
 * 🌐 **REST API Specification**: [`backend/api/README.md`](file:///d:/agentic%20ai/graph_rag/backend/api/README.md) — Upload, async indexing status, query, graph topology, and evaluation route contracts.
 * 📊 **Evaluation Benchmark Suite**: [`backend/evaluation/README.md`](file:///d:/agentic%20ai/graph_rag/backend/evaluation/README.md) — 10-question golden dataset, dual LLM-as-a-judge scorers (Groundedness & Correctness), automated test runner.
+* 💾 **Data Layer & Artifact Storage**: [`data/README.md`](file:///d:/agentic%20ai/graph_rag/data/README.md) — Raw uploads landing pad, NetworkX JSON graphs, Louvain summaries, and compiled C++ FAISS vector indices.
 * 🎨 **Editorial Motion Frontend**: [`frontend/README.md`](file:///d:/agentic%20ai/graph_rag/frontend/README.md) — React 18, Vite, Three.js WebGL shaders, 2D Marching Squares canvas, hand-coded mass-spring-damper physics engine.
 
 ---
@@ -424,3 +425,5 @@ dist/assets/index-C70Jq8zF.js    1,031.09 kB
 ## 10. License
 
 Distributed under the MIT License.
+
+abhijit 

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "computing_history.txt_c0000",
+    "text": "The Genesis of the World Wide Web and Digital Computing",
+    "file": "computing_history.txt",
+    "chunk_index": 0,
+    "char_count": 55
+  },
+  {
+    "id": "computing_history.txt_c0001",
+    "text": "In 1989, British computer scientist Tim Berners-Lee invented the World Wide Web while working at CERN, the European Organization for Nuclear Research located near Geneva, Switzerland. Recognizing that scientists across different universities and research institutions struggled to share data and findings seamlessly, Berners-Lee proposed an information management system based on hypertext",
+    "file": "computing_history.txt",
+    "chunk_index": 1,
+    "char_count": 389
+  },
+  {
+    "id": "computing_history.txt_c0002",
+    "text": ". Over the subsequent two years, he designed the foundational technologies of the Web, including HyperText Markup Language (HTML), Hypertext Transfer Protocol (HTTP), Uniform Resource Identifiers (URIs), and the world's first web browser and editor, named WorldWideWeb.",
+    "file": "computing_history.txt",
+    "chunk_index": 2,
+    "char_count": 269
+  },
+  {
+    "id": "computing_history.txt_c0003",
+    "text": "CERN provided a collaborative environment connecting international researchers across national borders. In December 1990, the first website was published on a NeXT computer at CERN, documenting the principles of hypermedia. Robert Cailliau, a Belgian systems engineer at CERN, collaborated with Berners-Lee to champion the project and lobby for computing resources. In April 1993, CERN made a landmark decision by releasing the Web source code into the public domain on a royalty-free basis, sparking widespread global adoption and decentralized development.",
+    "file": "computing_history.txt",
+    "chunk_index": 3,
+    "char_count": 558
+  },
+  {
+    "id": "computing_history.txt_c0004",
+    "text": "The development of the Web built upon earlier computing milestones. In the late 1960s, the Advanced Research Projects Agency Network (ARPANET) developed packet-switching technologies under the guidance of researchers including Vint Cerf and Bob Kahn, who subsequently established the TCP/IP networking protocols. Concurrently, universities and computing research laboratories across the globe contributed to operating system architectures, distributed file systems, and graphical user interfaces.",
+    "file": "computing_history.txt",
+    "chunk_index": 4,
+    "char_count": 496
+  },
+  {
+    "id": "computing_history.txt_c0005",
+    "text": "The intersection of decentralized protocols, open standards, and hyperlinked document architectures fundamentally transformed international communication. By unifying disparate networking standards into an accessible global hypermedia system, these foundational technologies enabled modern digital collaboration and established the infrastructure for worldwide knowledge sharing.",
+    "file": "computing_history.txt",
+    "chunk_index": 5,
+    "char_count": 379
+  },
+  {
+    "id": "RESUME_ABHIJIT (3).pdf_c0000",
+    "text": "Abhijit Karmakar\nAI & Machine Learning Specialist\nabhijitkarmakarop1@gmail.com|github.com/abhijit0343|linkedin.com/in/abhijit-karmakar-024069329\nPROFILE\nDynamic B.Tech student and aspiring AI & Generative AI Lead with a solid foundation in Machine Learning, Deep\nLearning (CNNs, ANNs), and data-driven research. Proven experience in developing neural network architectures and\nconducting advanced sensor data analysis through a research internship at NIT Durgapur. Passionate about leveraging",
+    "file": "RESUME_ABHIJIT (3).pdf",
+    "chunk_index": 0,
+    "char_count": 492
+  },
+  {
+    "id": "RESUME_ABHIJIT (3).pdf_c0001",
+    "text": "artificial intelligence, predictive modeling, and clean algorithmic logic to architect intelligent solutions and solve complex\nreal-world challenges.\nEDUCATION\nDr. B.C. Roy Engineering College, Durgapur 2024 – 2028\nBachelor of Technology (B.Tech)\nFirst Year GPA: 7.8|Second Year YGPA: 8.02\nWORK EXPERIENCE\nNational Institute of Technology Durgapur October 2026 – April 2027\nResearch Intern\n•Selected for a six-month research internship at the Systems Research Lab, Department of Computer Science & Engi-\nneering.",
+    "file": "RESUME_ABHIJIT (3).pdf",
+    "chunk_index": 1,
+    "char_count": 512
+  },
+  {
+    "id": "RESUME_ABHIJIT (3).pdf_c0002",
+    "text": "neering.\n•Working under the supervision of Dr. Sujoy Saha on the project ”Digital Twin for Pollution Data Analysis in Kitchen\nEnvironments.”\n•Processing complex sensor data and analyzing pollution metrics to develop a digital twin model, validating system\narchitectures for real-time environmental monitoring.\nPROJECTS\nNeuroScan AI — Brain Tumor MRI Explorer|github.com/abhijit0343/projectCNN\n•Developed a full-stack research interface to explore deep CNN feature representations on brain MRI scans, executing\nreal-time inference using a trained EfficientNet-B0 PyTorch model.",
+    "file": "RESUME_ABHIJIT (3).pdf",
+    "chunk_index": 2,
+    "char_count": 576
+  },
+  {
+    "id": "RESUME_ABHIJIT (3).pdf_c0003",
+    "text": "real-time inference using a trained EfficientNet-B0 PyTorch model.\n•Integrated a responsive React and Tailwind CSS frontend with a Node.js and Express backend to process medical\nimaging data for educational and neuroimaging research purposes.\nFormula 1 Dynamics Simulation (ANN)|github.com/abhijit0343/f1car simulation ANN\n•Architected an Artificial Neural Network (ANN) to predict and simulate Formula 1 car performance metrics and track\ndynamics.\n•Processed and normalized extensive numerical datasets for model training, applying advanced predictive modeling",
+    "file": "RESUME_ABHIJIT (3).pdf",
+    "chunk_index": 3,
+    "char_count": 561
+  },
+  {
+    "id": "RESUME_ABHIJIT (3).pdf_c0004",
+    "text": "techniques to achieve high-fidelity simulations.\nComputer Vision Application (OpenCV)|github.com/abhijit0343/nit project\n•Developed a computer vision application utilizing OpenCV for real-time image processing, feature detection, and visual\ndata analysis.\n•Implemented frame manipulation and extraction algorithms to process visual inputs efficiently for the NIT research\ninitiative.\nSKILLS\n•AI & Machine Learning:Deep Learning, Convolutional Neural Networks (CNN), Artificial Neural Networks (ANN),\nGenerative AI, Predictive Modeling, Computer Vision (OpenCV)",
+    "file": "RESUME_ABHIJIT (3).pdf",
+    "chunk_index": 4,
+    "char_count": 560
+  },
+  {
+    "id": "RESUME_ABHIJIT (3).pdf_c0005",
+    "text": "Generative AI, Predictive Modeling, Computer Vision (OpenCV)\n•Programming Languages:Python, Java, C, Object-Oriented Programming (OOP)\n•Web & Backend:React.js, Node.js, Express.js, Tailwind CSS, JavaScript (ES6+)\n•Data & AI Libraries:NumPy, Pandas, Scikit-Learn, PyTorch, TensorFlow/Keras\n•Tools & Platforms:Git, GitHub, VS Code, Jupyter Notebooks\nHOBBIES\n•Learning and actively contributing within a team environment to achieve shared goals.\n•Collaborating on group projects and participating in collective problem-solving.",
+    "file": "RESUME_ABHIJIT (3).pdf",
+    "chunk_index": 5,
+    "char_count": 524
+  }
+]

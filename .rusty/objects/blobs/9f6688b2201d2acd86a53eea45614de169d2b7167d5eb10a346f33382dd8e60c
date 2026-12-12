@@ -1,0 +1,1250 @@
+{
+  "nodes": [
+    {
+      "id": "World Wide Web",
+      "label": "World Wide Web",
+      "type": "TECHNOLOGY",
+      "description": "Information system Information system invented by Tim Berners-Lee.",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0000",
+        "computing_history.txt_c0002",
+        "computing_history.txt_c0001",
+        "computing_history.txt_c0003"
+      ]
+    },
+    {
+      "id": "Digital Computing",
+      "label": "Digital Computing",
+      "type": "CONCEPT",
+      "description": "Field of computer science",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0000"
+      ]
+    },
+    {
+      "id": "Tim Berners-Lee",
+      "label": "Tim Berners-Lee",
+      "type": "PERSON",
+      "description": "British computer scientist who invented the World Wide Web. Scientist who invented the World Wide Web and created HTML and HTTP.",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0002",
+        "computing_history.txt_c0001"
+      ]
+    },
+    {
+      "id": "CERN",
+      "label": "CERN",
+      "type": "ORGANIZATION",
+      "description": "European Organization for Nuclear Research. European research organization",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0003",
+        "computing_history.txt_c0001"
+      ]
+    },
+    {
+      "id": "Geneva",
+      "label": "Geneva",
+      "type": "LOCATION",
+      "description": "City in Switzerland.",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0001"
+      ]
+    },
+    {
+      "id": "HyperText Markup Language",
+      "label": "HyperText Markup Language",
+      "type": "TECHNOLOGY",
+      "description": "Markup language used in the World Wide Web.",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0002"
+      ]
+    },
+    {
+      "id": "Hypertext Transfer Protocol",
+      "label": "Hypertext Transfer Protocol",
+      "type": "TECHNOLOGY",
+      "description": "Protocol used in the World Wide Web.",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0002"
+      ]
+    },
+    {
+      "id": "Uniform Resource Identifiers",
+      "label": "Uniform Resource Identifiers",
+      "type": "TECHNOLOGY",
+      "description": "Resource identification system used in the World Wide Web.",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0002"
+      ]
+    },
+    {
+      "id": "WorldWideWeb",
+      "label": "WorldWideWeb",
+      "type": "TECHNOLOGY",
+      "description": "First web browser and editor developed by Tim Berners-Lee.",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0002"
+      ]
+    },
+    {
+      "id": "Robert Cailliau",
+      "label": "Robert Cailliau",
+      "type": "PERSON",
+      "description": "Belgian systems engineer at CERN",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0003"
+      ]
+    },
+    {
+      "id": "NeXT",
+      "label": "NeXT",
+      "type": "TECHNOLOGY",
+      "description": "Computer manufacturer",
+      "community": 1,
+      "chunk_ids": [
+        "computing_history.txt_c0003"
+      ]
+    },
+    {
+      "id": "ARPANET",
+      "label": "ARPANET",
+      "type": "TECHNOLOGY",
+      "description": "Packet-switching network developed in the late 1960s.",
+      "community": 5,
+      "chunk_ids": [
+        "computing_history.txt_c0004"
+      ]
+    },
+    {
+      "id": "Vint Cerf",
+      "label": "Vint Cerf",
+      "type": "PERSON",
+      "description": "Computer scientist who contributed to the development of ARPANET and TCP/IP.",
+      "community": 5,
+      "chunk_ids": [
+        "computing_history.txt_c0004"
+      ]
+    },
+    {
+      "id": "Bob Kahn",
+      "label": "Bob Kahn",
+      "type": "PERSON",
+      "description": "Computer scientist who contributed to the development of ARPANET and TCP/IP.",
+      "community": 5,
+      "chunk_ids": [
+        "computing_history.txt_c0004"
+      ]
+    },
+    {
+      "id": "TCP/IP",
+      "label": "TCP/IP",
+      "type": "TECHNOLOGY",
+      "description": "Networking protocols established by Vint Cerf and Bob Kahn.",
+      "community": 5,
+      "chunk_ids": [
+        "computing_history.txt_c0004"
+      ]
+    },
+    {
+      "id": "decentralized protocols",
+      "label": "decentralized protocols",
+      "type": "CONCEPT",
+      "description": "Fundamental technologies for unifying disparate networking standards.",
+      "community": 3,
+      "chunk_ids": [
+        "computing_history.txt_c0005"
+      ]
+    },
+    {
+      "id": "open standards",
+      "label": "open standards",
+      "type": "CONCEPT",
+      "description": "Key principles for unifying disparate networking standards.",
+      "community": 3,
+      "chunk_ids": [
+        "computing_history.txt_c0005"
+      ]
+    },
+    {
+      "id": "hyperlinked document architectures",
+      "label": "hyperlinked document architectures",
+      "type": "CONCEPT",
+      "description": "Fundamental technologies for unifying disparate networking standards.",
+      "community": 3,
+      "chunk_ids": [
+        "computing_history.txt_c0005"
+      ]
+    },
+    {
+      "id": "international communication",
+      "label": "international communication",
+      "type": "CONCEPT",
+      "description": "Area transformed by the intersection of decentralized protocols, open standards, and hyperlinked document architectures.",
+      "community": 3,
+      "chunk_ids": [
+        "computing_history.txt_c0005"
+      ]
+    },
+    {
+      "id": "global hypermedia system",
+      "label": "global hypermedia system",
+      "type": "CONCEPT",
+      "description": "Accessible system unifying disparate networking standards.",
+      "community": 3,
+      "chunk_ids": [
+        "computing_history.txt_c0005"
+      ]
+    },
+    {
+      "id": "modern digital collaboration",
+      "label": "modern digital collaboration",
+      "type": "CONCEPT",
+      "description": "Result of the intersection of decentralized protocols, open standards, and hyperlinked document architectures.",
+      "community": 3,
+      "chunk_ids": [
+        "computing_history.txt_c0005"
+      ]
+    },
+    {
+      "id": "worldwide knowledge sharing",
+      "label": "worldwide knowledge sharing",
+      "type": "CONCEPT",
+      "description": "Established infrastructure for the intersection of decentralized protocols, open standards, and hyperlinked document architectures.",
+      "community": 3,
+      "chunk_ids": [
+        "computing_history.txt_c0005"
+      ]
+    },
+    {
+      "id": "Abhijit Karmakar",
+      "label": "Abhijit Karmakar",
+      "type": "PERSON",
+      "description": "AI & Machine Learning Specialist Developer of the computer vision application",
+      "community": 4,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0000",
+        "RESUME_ABHIJIT (3).pdf_c0004"
+      ]
+    },
+    {
+      "id": "NIT Durgapur",
+      "label": "NIT Durgapur",
+      "type": "ORGANIZATION",
+      "description": "Institution where Abhijit Karmakar conducted a research internship City in India where Dr. B.C. Roy Engineering College is located.",
+      "community": 2,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0000",
+        "RESUME_ABHIJIT (3).pdf_c0001"
+      ]
+    },
+    {
+      "id": "GitHub",
+      "label": "GitHub",
+      "type": "PLATFORM",
+      "description": "Social platform for developers and researchers Web-based platform for version control and collaboration. Web-based platform for version control and collaboration",
+      "community": 4,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0000",
+        "RESUME_ABHIJIT (3).pdf_c0003",
+        "RESUME_ABHIJIT (3).pdf_c0005",
+        "RESUME_ABHIJIT (3).pdf_c0004"
+      ]
+    },
+    {
+      "id": "LinkedIn",
+      "label": "LinkedIn",
+      "type": "PLATFORM",
+      "description": "Professional networking platform",
+      "community": 4,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0000"
+      ]
+    },
+    {
+      "id": "Dr. B.C. Roy Engineering College",
+      "label": "Dr. B.C. Roy Engineering College",
+      "type": "ORGANIZATION",
+      "description": "Engineering college in Durgapur where Dr. B.C. Roy studied.",
+      "community": 2,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0001"
+      ]
+    },
+    {
+      "id": "National Institute of Technology Durgapur",
+      "label": "National Institute of Technology Durgapur",
+      "type": "ORGANIZATION",
+      "description": "Research institution in Durgapur where Dr. B.C. Roy worked as a Research Intern.",
+      "community": 2,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0001"
+      ]
+    },
+    {
+      "id": "Systems Research Lab",
+      "label": "Systems Research Lab",
+      "type": "ORGANIZATION",
+      "description": "Research lab within the Department of Computer Science & Engineering at National Institute of Technology Durgapur.",
+      "community": 2,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0001"
+      ]
+    },
+    {
+      "id": "Department of Computer Science & Engineering",
+      "label": "Department of Computer Science & Engineering",
+      "type": "ORGANIZATION",
+      "description": "Department within National Institute of Technology Durgapur where the Systems Research Lab is located.",
+      "community": 2,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0001"
+      ]
+    },
+    {
+      "id": "Computer Science",
+      "label": "Computer Science",
+      "type": "FIELD",
+      "description": "Field of study at National Institute of Technology Durgapur.",
+      "community": 2,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0001"
+      ]
+    },
+    {
+      "id": "Engineering",
+      "label": "Engineering",
+      "type": "FIELD",
+      "description": "Field of study at Dr. B.C. Roy Engineering College and National Institute of Technology Durgapur.",
+      "community": 2,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0001"
+      ]
+    },
+    {
+      "id": "Sujoy Saha",
+      "label": "Sujoy Saha",
+      "type": "PERSON",
+      "description": "Researcher supervising the Digital Twin project.",
+      "community": 6,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0002"
+      ]
+    },
+    {
+      "id": "Digital Twin",
+      "label": "Digital Twin",
+      "type": "CONCEPT",
+      "description": "Research project focused on pollution data analysis in kitchen environments.",
+      "community": 6,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0002"
+      ]
+    },
+    {
+      "id": "NeuroScan AI",
+      "label": "NeuroScan AI",
+      "type": "PROJECT",
+      "description": "Research project exploring deep CNN feature representations on brain MRI scans.",
+      "community": 6,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0002"
+      ]
+    },
+    {
+      "id": "EfficientNet-B0",
+      "label": "EfficientNet-B0",
+      "type": "TECHNOLOGY",
+      "description": "Deep learning model used for real-time inference.",
+      "community": 7,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0003"
+      ]
+    },
+    {
+      "id": "PyTorch",
+      "label": "PyTorch",
+      "type": "TECHNOLOGY",
+      "description": "Deep learning framework used for EfficientNet-B0 model. Library for deep learning.",
+      "community": 7,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0003",
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "React",
+      "label": "React",
+      "type": "TECHNOLOGY",
+      "description": "Frontend framework used for responsive UI.",
+      "community": 8,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0003"
+      ]
+    },
+    {
+      "id": "Tailwind CSS",
+      "label": "Tailwind CSS",
+      "type": "TECHNOLOGY",
+      "description": "CSS framework used for styling. CSS framework.",
+      "community": 8,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0003",
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Node.js",
+      "label": "Node.js",
+      "type": "TECHNOLOGY",
+      "description": "JavaScript runtime environment used for backend processing. JavaScript runtime environment.",
+      "community": 9,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0003",
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Express",
+      "label": "Express",
+      "type": "TECHNOLOGY",
+      "description": "Node.js framework used for building backend API.",
+      "community": 9,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0003"
+      ]
+    },
+    {
+      "id": "Artificial Neural Network",
+      "label": "Artificial Neural Network",
+      "type": "CONCEPT",
+      "description": "Machine learning model used for prediction and simulation. Type of neural network used in machine learning",
+      "community": 10,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0003",
+        "RESUME_ABHIJIT (3).pdf_c0004"
+      ]
+    },
+    {
+      "id": "Formula 1",
+      "label": "Formula 1",
+      "type": "CONCEPT",
+      "description": "Automotive racing competition.",
+      "community": 4,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0003"
+      ]
+    },
+    {
+      "id": "ANN",
+      "label": "ANN",
+      "type": "CONCEPT",
+      "description": "Artificial Neural Network model used for simulation.",
+      "community": 4,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0003"
+      ]
+    },
+    {
+      "id": "OpenCV",
+      "label": "OpenCV",
+      "type": "TECHNOLOGY",
+      "description": "Computer Vision library used in the application Computer vision library.",
+      "community": 4,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0004",
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Convolutional Neural Networks (CNN)",
+      "label": "Convolutional Neural Networks (CNN)",
+      "type": "CONCEPT",
+      "description": "Type of neural network used in computer vision",
+      "community": 11,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0004"
+      ]
+    },
+    {
+      "id": "Deep Learning",
+      "label": "Deep Learning",
+      "type": "CONCEPT",
+      "description": "Subfield of machine learning using neural networks",
+      "community": 12,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0004"
+      ]
+    },
+    {
+      "id": "NIT",
+      "label": "NIT",
+      "type": "ORGANIZATION",
+      "description": "National Institute of Technology",
+      "community": 4,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0004"
+      ]
+    },
+    {
+      "id": "Generative AI",
+      "label": "Generative AI",
+      "type": "CONCEPT",
+      "description": "Artificial intelligence technique that generates new data.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Predictive Modeling",
+      "label": "Predictive Modeling",
+      "type": "CONCEPT",
+      "description": "Statistical technique used to make predictions.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Computer Vision",
+      "label": "Computer Vision",
+      "type": "CONCEPT",
+      "description": "Field of study that deals with the interaction between computers and visual information.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Python",
+      "label": "Python",
+      "type": "PROGRAMMING_LANGUAGE",
+      "description": "High-level programming language.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Java",
+      "label": "Java",
+      "type": "PROGRAMMING_LANGUAGE",
+      "description": "Object-oriented programming language.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "C",
+      "label": "C",
+      "type": "PROGRAMMING_LANGUAGE",
+      "description": "Low-level programming language.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Object-Oriented Programming",
+      "label": "Object-Oriented Programming",
+      "type": "CONCEPT",
+      "description": "Programming paradigm that organizes software design around objects and their interactions.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "React.js",
+      "label": "React.js",
+      "type": "WEB_TECHNOLOGY",
+      "description": "JavaScript library for building user interfaces.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Express.js",
+      "label": "Express.js",
+      "type": "WEB_TECHNOLOGY",
+      "description": "Node.js web application framework.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "JavaScript",
+      "label": "JavaScript",
+      "type": "PROGRAMMING_LANGUAGE",
+      "description": "High-level programming language.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "ES6+",
+      "label": "ES6+",
+      "type": "PROGRAMMING_LANGUAGE_VERSION",
+      "description": "Version of JavaScript.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "NumPy",
+      "label": "NumPy",
+      "type": "DATA_LIBRARY",
+      "description": "Library for efficient numerical computation.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Pandas",
+      "label": "Pandas",
+      "type": "DATA_LIBRARY",
+      "description": "Library for data manipulation and analysis.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Scikit-Learn",
+      "label": "Scikit-Learn",
+      "type": "DATA_LIBRARY",
+      "description": "Library for machine learning.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "TensorFlow",
+      "label": "TensorFlow",
+      "type": "DATA_LIBRARY",
+      "description": "Library for deep learning.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Keras",
+      "label": "Keras",
+      "type": "DATA_LIBRARY",
+      "description": "Library for deep learning.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Git",
+      "label": "Git",
+      "type": "TOOL",
+      "description": "Version control system.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "VS Code",
+      "label": "VS Code",
+      "type": "EDITOR",
+      "description": "Integrated development environment.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "Jupyter Notebooks",
+      "label": "Jupyter Notebooks",
+      "type": "EDITOR",
+      "description": "Interactive computing environment.",
+      "community": 0,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0005"
+      ]
+    },
+    {
+      "id": "2024-2028",
+      "label": "2024-2028",
+      "type": "CONCEPT",
+      "description": "",
+      "community": 2,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0001"
+      ]
+    },
+    {
+      "id": "2026-2027",
+      "label": "2026-2027",
+      "type": "CONCEPT",
+      "description": "",
+      "community": 2,
+      "chunk_ids": [
+        "RESUME_ABHIJIT (3).pdf_c0001"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "source": "World Wide Web",
+      "target": "Digital Computing",
+      "relation": "PART_OF",
+      "description": "World Wide Web is part of digital computing",
+      "weight": 1.0
+    },
+    {
+      "source": "World Wide Web",
+      "target": "Tim Berners-Lee",
+      "relation": "INVENTED",
+      "description": "Tim Berners-Lee invented the World Wide Web.",
+      "weight": 2.0
+    },
+    {
+      "source": "World Wide Web",
+      "target": "CERN",
+      "relation": "PUBLISHED",
+      "description": "CERN published the first website",
+      "weight": 4.0
+    },
+    {
+      "source": "World Wide Web",
+      "target": "Robert Cailliau",
+      "relation": "COLLABORATED",
+      "description": "Robert Cailliau collaborated with the World Wide Web",
+      "weight": 2.0
+    },
+    {
+      "source": "Tim Berners-Lee",
+      "target": "CERN",
+      "relation": "WORKED_AT",
+      "description": "Tim Berners-Lee was working at CERN when inventing the Web.",
+      "weight": 1.0
+    },
+    {
+      "source": "Tim Berners-Lee",
+      "target": "HyperText Markup Language",
+      "relation": "DESIGNED",
+      "description": "Tim Berners-Lee designed the HyperText Markup Language.",
+      "weight": 1.0
+    },
+    {
+      "source": "Tim Berners-Lee",
+      "target": "Hypertext Transfer Protocol",
+      "relation": "DESIGNED",
+      "description": "Tim Berners-Lee designed the Hypertext Transfer Protocol.",
+      "weight": 1.0
+    },
+    {
+      "source": "Tim Berners-Lee",
+      "target": "Uniform Resource Identifiers",
+      "relation": "DESIGNED",
+      "description": "Tim Berners-Lee designed the Uniform Resource Identifiers.",
+      "weight": 1.0
+    },
+    {
+      "source": "Tim Berners-Lee",
+      "target": "WorldWideWeb",
+      "relation": "DESIGNED",
+      "description": "Tim Berners-Lee designed the WorldWideWeb.",
+      "weight": 1.0
+    },
+    {
+      "source": "CERN",
+      "target": "Geneva",
+      "relation": "LOCATED_IN",
+      "description": "CERN is situated in Geneva, Switzerland.",
+      "weight": 1.0
+    },
+    {
+      "source": "CERN",
+      "target": "Robert Cailliau",
+      "relation": "EMPLOYEE",
+      "description": "CERN employed Robert Cailliau",
+      "weight": 2.0
+    },
+    {
+      "source": "CERN",
+      "target": "NeXT",
+      "relation": "USED",
+      "description": "CERN used a NeXT computer",
+      "weight": 1.0
+    },
+    {
+      "source": "ARPANET",
+      "target": "Vint Cerf",
+      "relation": "CONTRIBUTED_TO",
+      "description": "ARPANET was developed by Vint Cerf and others.",
+      "weight": 1.0
+    },
+    {
+      "source": "ARPANET",
+      "target": "Bob Kahn",
+      "relation": "CONTRIBUTED_TO",
+      "description": "ARPANET was developed by Vint Cerf and Bob Kahn.",
+      "weight": 1.0
+    },
+    {
+      "source": "ARPANET",
+      "target": "TCP/IP",
+      "relation": "DEVELOPED",
+      "description": "ARPANET developed packet-switching technologies that led to TCP/IP.",
+      "weight": 1.0
+    },
+    {
+      "source": "Vint Cerf",
+      "target": "TCP/IP",
+      "relation": "CONTRIBUTED_TO",
+      "description": "Vint Cerf contributed to the development of TCP/IP.",
+      "weight": 1.0
+    },
+    {
+      "source": "Bob Kahn",
+      "target": "TCP/IP",
+      "relation": "CONTRIBUTED_TO",
+      "description": "Bob Kahn contributed to the development of TCP/IP.",
+      "weight": 1.0
+    },
+    {
+      "source": "decentralized protocols",
+      "target": "open standards",
+      "relation": "PART_OF",
+      "description": "Decentralized protocols are part of open standards.",
+      "weight": 1.0
+    },
+    {
+      "source": "decentralized protocols",
+      "target": "hyperlinked document architectures",
+      "relation": "PART_OF",
+      "description": "Decentralized protocols are part of hyperlinked document architectures.",
+      "weight": 1.0
+    },
+    {
+      "source": "decentralized protocols",
+      "target": "international communication",
+      "relation": "TRANSFORMED",
+      "description": "Decentralized protocols transformed international communication.",
+      "weight": 1.0
+    },
+    {
+      "source": "open standards",
+      "target": "global hypermedia system",
+      "relation": "PART_OF",
+      "description": "Open standards are part of the global hypermedia system.",
+      "weight": 1.0
+    },
+    {
+      "source": "open standards",
+      "target": "modern digital collaboration",
+      "relation": "PART_OF",
+      "description": "Open standards are part of modern digital collaboration.",
+      "weight": 1.0
+    },
+    {
+      "source": "open standards",
+      "target": "worldwide knowledge sharing",
+      "relation": "PART_OF",
+      "description": "Open standards are part of worldwide knowledge sharing.",
+      "weight": 1.0
+    },
+    {
+      "source": "hyperlinked document architectures",
+      "target": "global hypermedia system",
+      "relation": "PART_OF",
+      "description": "Hyperlinked document architectures are part of the global hypermedia system.",
+      "weight": 1.0
+    },
+    {
+      "source": "hyperlinked document architectures",
+      "target": "modern digital collaboration",
+      "relation": "PART_OF",
+      "description": "Hyperlinked document architectures are part of modern digital collaboration.",
+      "weight": 1.0
+    },
+    {
+      "source": "hyperlinked document architectures",
+      "target": "worldwide knowledge sharing",
+      "relation": "PART_OF",
+      "description": "Hyperlinked document architectures are part of worldwide knowledge sharing.",
+      "weight": 1.0
+    },
+    {
+      "source": "global hypermedia system",
+      "target": "modern digital collaboration",
+      "relation": "PART_OF",
+      "description": "The global hypermedia system is part of modern digital collaboration.",
+      "weight": 1.0
+    },
+    {
+      "source": "global hypermedia system",
+      "target": "worldwide knowledge sharing",
+      "relation": "PART_OF",
+      "description": "The global hypermedia system is part of worldwide knowledge sharing.",
+      "weight": 1.0
+    },
+    {
+      "source": "Abhijit Karmakar",
+      "target": "NIT Durgapur",
+      "relation": "INTERNSHIPPED_AT",
+      "description": "Abhijit Karmakar conducted a research internship at NIT Durgapur",
+      "weight": 2.0
+    },
+    {
+      "source": "Abhijit Karmakar",
+      "target": "GitHub",
+      "relation": "HAS_PROFILE_ON",
+      "description": "Abhijit Karmakar has a profile on GitHub",
+      "weight": 2.0
+    },
+    {
+      "source": "Abhijit Karmakar",
+      "target": "LinkedIn",
+      "relation": "HAS_PROFILE_ON",
+      "description": "Abhijit Karmakar has a profile on LinkedIn",
+      "weight": 1.0
+    },
+    {
+      "source": "Abhijit Karmakar",
+      "target": "OpenCV",
+      "relation": "USED",
+      "description": "Abhijit used OpenCV for the application",
+      "weight": 1.0
+    },
+    {
+      "source": "Abhijit Karmakar",
+      "target": "NIT",
+      "relation": "WORKED_ON",
+      "description": "Abhijit worked on the NIT research initiative",
+      "weight": 2.0
+    },
+    {
+      "source": "NIT Durgapur",
+      "target": "Dr. B.C. Roy Engineering College",
+      "relation": "LOCATED_IN",
+      "description": "Dr. B.C. Roy Engineering College is located in Durgapur.",
+      "weight": 2.0
+    },
+    {
+      "source": "NIT Durgapur",
+      "target": "National Institute of Technology Durgapur",
+      "relation": "LOCATED_IN",
+      "description": "National Institute of Technology Durgapur is located in Durgapur.",
+      "weight": 1.0
+    },
+    {
+      "source": "NIT Durgapur",
+      "target": "Systems Research Lab",
+      "relation": "LOCATED_IN",
+      "description": "Systems Research Lab is located in Durgapur.",
+      "weight": 1.0
+    },
+    {
+      "source": "NIT Durgapur",
+      "target": "Department of Computer Science & Engineering",
+      "relation": "LOCATED_IN",
+      "description": "Department of Computer Science & Engineering is located in Durgapur.",
+      "weight": 1.0
+    },
+    {
+      "source": "GitHub",
+      "target": "ANN",
+      "relation": "HOSTED_ON",
+      "description": "ANN model is hosted on GitHub platform.",
+      "weight": 2.0
+    },
+    {
+      "source": "GitHub",
+      "target": "Generative AI",
+      "relation": "RELATED_TO",
+      "description": "GitHub is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Dr. B.C. Roy Engineering College",
+      "target": "Computer Science",
+      "relation": "OFFERED",
+      "description": "Dr. B.C. Roy Engineering College offers Computer Science as a field of study.",
+      "weight": 1.0
+    },
+    {
+      "source": "Dr. B.C. Roy Engineering College",
+      "target": "Engineering",
+      "relation": "OFFERED",
+      "description": "Dr. B.C. Roy Engineering College offers Engineering as a field of study.",
+      "weight": 1.0
+    },
+    {
+      "source": "Dr. B.C. Roy Engineering College",
+      "target": "National Institute of Technology Durgapur",
+      "relation": "ATTENDED",
+      "description": "Dr. B.C. Roy attended National Institute of Technology Durgapur.",
+      "weight": 1.0
+    },
+    {
+      "source": "Dr. B.C. Roy Engineering College",
+      "target": "2024-2028",
+      "relation": "ATTENDED",
+      "description": "Dr. B.C. Roy attended Dr. B.C. Roy Engineering College from 2024-2028.",
+      "weight": 2.0
+    },
+    {
+      "source": "National Institute of Technology Durgapur",
+      "target": "Systems Research Lab",
+      "relation": "PART_OF",
+      "description": "Systems Research Lab is part of National Institute of Technology Durgapur.",
+      "weight": 1.0
+    },
+    {
+      "source": "National Institute of Technology Durgapur",
+      "target": "Department of Computer Science & Engineering",
+      "relation": "PART_OF",
+      "description": "Department of Computer Science & Engineering is part of National Institute of Technology Durgapur.",
+      "weight": 1.0
+    },
+    {
+      "source": "National Institute of Technology Durgapur",
+      "target": "Computer Science",
+      "relation": "OFFERED",
+      "description": "National Institute of Technology Durgapur offers Computer Science as a field of study.",
+      "weight": 1.0
+    },
+    {
+      "source": "National Institute of Technology Durgapur",
+      "target": "Engineering",
+      "relation": "OFFERED",
+      "description": "National Institute of Technology Durgapur offers Engineering as a field of study.",
+      "weight": 1.0
+    },
+    {
+      "source": "National Institute of Technology Durgapur",
+      "target": "2026-2027",
+      "relation": "WORKED_AT",
+      "description": "Dr. B.C. Roy worked at National Institute of Technology Durgapur from 2026-2027.",
+      "weight": 2.0
+    },
+    {
+      "source": "Sujoy Saha",
+      "target": "Digital Twin",
+      "relation": "SUPERVISED",
+      "description": "Sujoy Saha supervised the Digital Twin project.",
+      "weight": 1.0
+    },
+    {
+      "source": "Sujoy Saha",
+      "target": "NeuroScan AI",
+      "relation": "DEVELOPED_FOR",
+      "description": "NeuroScan AI was developed for Sujoy Saha's supervision.",
+      "weight": 1.0
+    },
+    {
+      "source": "Digital Twin",
+      "target": "NeuroScan AI",
+      "relation": "PART_OF",
+      "description": "Digital Twin is a part of the NeuroScan AI project.",
+      "weight": 1.0
+    },
+    {
+      "source": "EfficientNet-B0",
+      "target": "PyTorch",
+      "relation": "USED_IN",
+      "description": "EfficientNet-B0 model uses PyTorch framework.",
+      "weight": 2.0
+    },
+    {
+      "source": "PyTorch",
+      "target": "Generative AI",
+      "relation": "USED_FOR",
+      "description": "PyTorch is used for generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "React",
+      "target": "Tailwind CSS",
+      "relation": "USED_IN",
+      "description": "React framework uses Tailwind CSS for styling.",
+      "weight": 2.0
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "Generative AI",
+      "relation": "RELATED_TO",
+      "description": "Tailwind CSS is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Node.js",
+      "target": "Express",
+      "relation": "USED_IN",
+      "description": "Node.js runtime environment uses Express framework.",
+      "weight": 2.0
+    },
+    {
+      "source": "Node.js",
+      "target": "Generative AI",
+      "relation": "RELATED_TO",
+      "description": "Node.js is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Formula 1",
+      "target": "ANN",
+      "relation": "USED_FOR",
+      "description": "ANN model is used for simulating Formula 1 car performance.",
+      "weight": 1.0
+    },
+    {
+      "source": "OpenCV",
+      "target": "Generative AI",
+      "relation": "RELATED_TO",
+      "description": "Generative AI is related to OpenCV.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Predictive Modeling",
+      "relation": "RELATED_TO",
+      "description": "Generative AI is related to predictive modeling.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Computer Vision",
+      "relation": "RELATED_TO",
+      "description": "Generative AI is related to computer vision.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Python",
+      "relation": "USED_FOR",
+      "description": "Python is used for generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Java",
+      "relation": "USED_FOR",
+      "description": "Java is used for generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "C",
+      "relation": "USED_FOR",
+      "description": "C is used for generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Object-Oriented Programming",
+      "relation": "RELATED_TO",
+      "description": "Object-Oriented Programming is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "React.js",
+      "relation": "RELATED_TO",
+      "description": "React.js is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Express.js",
+      "relation": "RELATED_TO",
+      "description": "Express.js is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "JavaScript",
+      "relation": "RELATED_TO",
+      "description": "JavaScript is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "ES6+",
+      "relation": "RELATED_TO",
+      "description": "ES6+ is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "NumPy",
+      "relation": "USED_FOR",
+      "description": "NumPy is used for generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Pandas",
+      "relation": "USED_FOR",
+      "description": "Pandas is used for generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Scikit-Learn",
+      "relation": "USED_FOR",
+      "description": "Scikit-Learn is used for generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "TensorFlow",
+      "relation": "USED_FOR",
+      "description": "TensorFlow is used for generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Keras",
+      "relation": "USED_FOR",
+      "description": "Keras is used for generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Git",
+      "relation": "RELATED_TO",
+      "description": "Git is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "VS Code",
+      "relation": "RELATED_TO",
+      "description": "VS Code is related to generative AI.",
+      "weight": 1.0
+    },
+    {
+      "source": "Generative AI",
+      "target": "Jupyter Notebooks",
+      "relation": "RELATED_TO",
+      "description": "Jupyter Notebooks is related to generative AI.",
+      "weight": 1.0
+    }
+  ]
+}
